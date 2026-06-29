@@ -55,11 +55,21 @@ a {
 }
 
 .btn {
-    border: 1px solid #2e2d2d;
-    background-color: #ffffff;
-    color: #000000;
+    border: none;
+    background-color: #ff6f20;
+    color: #ffffff;
     border-radius: 30px;
     padding: 10px 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ff8c40;
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
 }
 
 .cta .secondary {
