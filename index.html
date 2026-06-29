@@ -5,6 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Curser</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="assets/Icon.png" />
 </head>
 
 <body>
@@ -13,8 +15,6 @@
         <a href="/" class="logo">
             <img class="icon" src="assets/Icon.png" alt="Cursor App Icon" />
             <h3>CURSOR</h3>
-            <link rel="stylesheet" href="style.css" />
-            <link rel="icon" type="image/x-icon" href="assets/Icon.png" />
         </a>
         <nav>
             <ul>
@@ -38,7 +38,7 @@
                 <br />
                 Cursor is the best way to code with AI.
             </h2>
-            <a href="#" class="btn" download>Download for Windows ↓</a>
+            <a href="#" class="btn" id="engagement-button" download>Download for Windows ↓</a>
         </section>
 
         <!-- ================= Images Section  ================= -->
@@ -385,6 +385,12 @@
             </div>
         </div>
     </footer>
+    <script>
+        document.getElementById('engagement-button').addEventListener('click', function() {
+            // Track user engagement
+            console.log('Button clicked!'); // Replace with actual analytics tracking code
+        });
+    </script>
 </body>
 
 </html>
