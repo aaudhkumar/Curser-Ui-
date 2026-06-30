@@ -5,6 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Curser</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="assets/Icon.png" />
 </head>
 
 <body>
@@ -13,8 +15,6 @@
         <a href="/" class="logo">
             <img class="icon" src="assets/Icon.png" alt="Cursor App Icon" />
             <h3>CURSOR</h3>
-            <link rel="stylesheet" href="style.css" />
-            <link rel="icon" type="image/x-icon" href="assets/Icon.png" />
         </a>
         <nav>
             <ul>
@@ -28,6 +28,7 @@
             <a href="#" class="btn secondary">Sign in</a>
             <a href="#" class="btn primary" download>Download</a>
         </div>
+        <button id="theme-toggle" class="btn">🌙</button>
     </header>
 
     <main>
@@ -369,7 +370,8 @@
                 <ul>
                     <li><a href="#">X</a></li>
                     <li><a href="#">LinkedIn</a></li>
-                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">YouTube</a>
+                    </li>
                 </ul>
             </nav>
         </div>
@@ -385,6 +387,18 @@
             </div>
         </div>
     </footer>
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        document.body.classList.add(currentTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            document.body.classList.replace(currentTheme, newTheme);
+            localStorage.setItem('theme', newTheme);
+            themeToggle.textContent = newTheme === 'light' ? '🌙' : '☀️';
+        });
+    </script>
 </body>
 
 </html>
