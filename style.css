@@ -338,3 +338,34 @@ footer {
 .footer-options label span {
     margin: 5px;
 }
+
+/* Dark Mode Styles */
+body.dark {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+header.dark {
+    background-color: #ffffff;
+}
+
+header.dark a {
+    color: #000000;
+}
+
+.btn.dark {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.sections.dark {
+    background-color: #f0f0f0;
+}
+
+.testimonials.dark {
+    background-color: #f0f0f0;
+}
+
+.footer.dark {
+    background-color: #f0f0f0;
+}
