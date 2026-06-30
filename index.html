@@ -5,6 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Curser</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="assets/Icon.png" />
 </head>
 
 <body>
@@ -13,8 +15,6 @@
         <a href="/" class="logo">
             <img class="icon" src="assets/Icon.png" alt="Cursor App Icon" />
             <h3>CURSOR</h3>
-            <link rel="stylesheet" href="style.css" />
-            <link rel="icon" type="image/x-icon" href="assets/Icon.png" />
         </a>
         <nav>
             <ul>
@@ -27,6 +27,7 @@
         <div class="cta">
             <a href="#" class="btn secondary">Sign in</a>
             <a href="#" class="btn primary" download>Download</a>
+            <button id="theme-toggle" class="btn">🌙</button>
         </div>
     </header>
 
@@ -385,6 +386,30 @@
             </div>
         </div>
     </footer>
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        let isDarkMode = false;
+
+        // Check for saved user preference in localStorage
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+            isDarkMode = true;
+            themeToggle.innerHTML = '☀️'; // Sun icon for dark mode
+        }
+
+        themeToggle.addEventListener('click', () => {
+            isDarkMode = !isDarkMode;
+            if (isDarkMode) {
+                document.body.classList.add('dark-mode');
+                themeToggle.innerHTML = '☀️'; // Sun icon for dark mode
+                localStorage.setItem('theme', 'dark');
+            } else {
+                document.body.classList.remove('dark-mode');
+                themeToggle.innerHTML = '🌙'; // Moon icon for light mode
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    </script>
 </body>
 
 </html>
