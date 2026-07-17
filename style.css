@@ -11,6 +11,12 @@ body {
     max-width: 1330px;
     margin: auto;
     padding: 0 13px;
+    transition: background-color 1s, color 1s;
+}
+
+body.blue-theme {
+    background-color: #0000ff;
+    color: #ffffff;
 }
 
 header {
